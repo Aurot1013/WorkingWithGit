@@ -1,0 +1,6 @@
+{
+  "Name": "Tri de pays list",
+  "ProjectType": "Process",
+  "Description": "Processus vierge",
+  "MainFile": "Main.xaml"
+}
